@@ -37,10 +37,10 @@ Before starting, ensure you have the following:
 
 1. **Create a Droplet:**
    - Log in to your DigitalOcean account.
-   - Create a new droplet and choose Ubuntu 20.04 (or a compatible version).
-   - Select the droplet size based on your requirements (e.g., 2GB RAM, 1vCPU).
+   - Create a new droplet and choose Ubuntu 24.04 (or a compatible version).
+   - Select the droplet size based on your requirements (e.g., 8GB RAM, 2 AMD CPUs, 100 GB NVMe SSDs).
    - Choose a data center region close to your location.
-   - Add your SSH key for secure access.
+   - Add your SSH key for secure access or your password.
    - Create the droplet.
 
 2. **Access the Droplet:**
