@@ -131,4 +131,4 @@ This project is licensed under the MIT License. See the [LICENSE](https://github
 
 Thank you for using the Honeypot Deployment and Monitoring Project Wiki. For any further assistance, please refer to the [official documentation](https://github.com/telekom-security/tpotce/wiki) or contact the project maintainers.
 
-Dr. David Olotu
+Dr. David O. Olotu
